@@ -1,0 +1,180 @@
+{
+    "version": 1,
+    "blocks": [
+        {
+            "id": "block-01",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                2,
+                3
+            ],
+            "columns": [
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 0,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "https://blogger.googleusercontent.com/img/a/AVvXsEiciezDk7Fmfjxq-6OQBA-r5C6c-OWqnFiHTyIxb78Yb-TSRgRJHlz80z2WTX3Xf5xAIy0nXcBeMTJSUiVHkOphw3JwsUEPxWje8bNR6jYXZ1ySuvmy4pnxWzeeYBQ4nwMGVe6V_CMHKTff-QZOgCKUsMsNnRFkpYM70u5vWhI5Wp7mb0zDaBgQwQH0Era2=s426",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 50
+                }
+            ]
+        },
+        {
+            "id": "block-02",
+            "type": "ribbon",
+            "visible": true,
+            "text": "CALIGARI",
+            "repeat": 12,
+            "direction": "left",
+            "duration": 22,
+            "fontSize": 0.58,
+            "fontWeight": 700,
+            "letterSpacing": 0.03,
+            "textGap": 0,
+            "backgroundColor": null,
+            "textColor": null,
+            "padding": null,
+            "animated": true
+        },
+        {
+            "id": "block-03",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                3,
+                2
+            ],
+            "columns": [
+                1,
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 1,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "https://blogger.googleusercontent.com/img/a/AVvXsEgXTTJQjQYhd6frNFWQd0SodgXWQhEyCsRXS5zX4luf0lZbACJ5RM7AqoeGkZ0LOpCb9c-a-Nq51fV-I1waVKHw10Ki68leC2Yh1D0Bg6fj2BleqcmHRzNxSVxqUPmtVAKcIfgFMDn8U_GdwXZsBZJv-CyJfpcWeUotmrAnYKuRFhb19Pz8xnrmJtY6iPjH=s284",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 50
+                },
+                {
+                    "src": "https://blogger.googleusercontent.com/img/a/AVvXsEhaojefzKZ2lsHezd-Bbu97vh2an9A0SQr-O0QqM6w0TiWfWgqlGPVJXrJuH2IuY9GAhDPVEZKuj9ZsiPdMdsagHU5zgHaloIFAjTy2ZThZhYnBg95Pz6d8ZsQPme9RxI1n4eYRlRxpqJzcqNBEBVIdyZnaeMm49AORk8Ca2OLbDVaiq6VbphPGMhoyjdNe=s284",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 50
+                }
+            ]
+        },
+        {
+            "id": "block-04",
+            "type": "ribbon",
+            "visible": true,
+            "text": "CALIGARI",
+            "repeat": 12,
+            "direction": "right",
+            "duration": 22,
+            "fontSize": 0.58,
+            "fontWeight": 700,
+            "letterSpacing": 0.03,
+            "textGap": 0,
+            "backgroundColor": null,
+            "textColor": null,
+            "padding": null,
+            "animated": true
+        },
+        {
+            "id": "block-05",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                3,
+                2
+            ],
+            "columns": [
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 0,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "https://blogger.googleusercontent.com/img/a/AVvXsEhxaPHiGNudnKLmiCWAcyXvmzkZAE0cZaoThETndb1oNB5TrrCsUeM_axRwVoE27fCmeb6hE0hYrG6M1S3rUC3nSY6KpkhSuFPqXdbIRVrjXPVM-QHd9axLIa7DpyeGEwvjD9_CrJk230l2M2I4uBUVVFO_GRYDsHMCGNeMfRqDoj7Fbp-6VEuHfzkftIIz=s1255",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 50
+                }
+            ]
+        },
+        {
+            "id": "block-06",
+            "type": "ribbon",
+            "visible": true,
+            "text": "CALIGARI",
+            "repeat": 12,
+            "direction": "left",
+            "duration": 22,
+            "fontSize": 0.58,
+            "fontWeight": 700,
+            "letterSpacing": 0.03,
+            "textGap": 0,
+            "backgroundColor": null,
+            "textColor": null,
+            "padding": null,
+            "animated": true
+        },
+        {
+            "id": "block-07",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                3,
+                2
+            ],
+            "columns": [
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 0,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "https://blogger.googleusercontent.com/img/a/AVvXsEg0XHsMbrxAj69gjCfjyaxelZpfN4KfVqCj3mqZ-MVH52U7q5SFaZZcJsHKof9ZZg5zNvFpp9x9g14VnOay3buKwvanNd0foI6yf-nU_SGXXSLdo4CpUvap0sI8ndeVQ_888We5qpu8xrO-o_l52j3adyZcg7BabEyDNwJiOvt3qdkoM70MGixLeewKkI-3=s1255",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 50
+                }
+            ]
+        }
+    ],
+    "fill": {
+        "enabled": true,
+        "type": "logo",
+        "text": "C"
+    }
+}
