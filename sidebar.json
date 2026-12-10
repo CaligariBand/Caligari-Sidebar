@@ -41,7 +41,7 @@
             "fontWeight": 700,
             "letterSpacing": 0.03,
             "textGap": 0,
-            "backgroundColor": "#00f900",
+            "backgroundColor": null,
             "textColor": null,
             "padding": null,
             "animated": true
