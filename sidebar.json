@@ -2,34 +2,6 @@
     "version": 1,
     "blocks": [
         {
-            "id": "block-01",
-            "type": "photos",
-            "visible": true,
-            "aspectRatio": [
-                2,
-                3
-            ],
-            "columns": [
-                1
-            ],
-            "rows": [
-                1
-            ],
-            "gap": 0,
-            "grayscale": true,
-            "saturation": 70,
-            "contrast": 108,
-            "gradient": true,
-            "photos": [
-                {
-                    "src": "photos/SIDEBARPHOTO_2026_12_09_002.webp",
-                    "fit": "cover",
-                    "positionX": 50,
-                    "positionY": 50
-                }
-            ]
-        },
-        {
             "id": "block-02",
             "type": "ribbon",
             "visible": true,
@@ -45,6 +17,34 @@
             "textColor": null,
             "padding": null,
             "animated": true
+        },
+        {
+            "id": "block-01",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                2,
+                3
+            ],
+            "columns": [
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 0,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "photos/SIDEBARPHOTO_2026_12_09_002.webp",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 50
+                }
+            ]
         },
         {
             "id": "block-03",
