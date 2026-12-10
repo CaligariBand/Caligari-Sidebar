@@ -2,23 +2,6 @@
     "version": 1,
     "blocks": [
         {
-            "id": "block-02",
-            "type": "ribbon",
-            "visible": true,
-            "text": "CALIGARI",
-            "repeat": 12,
-            "direction": "left",
-            "duration": 22,
-            "fontSize": 0.58,
-            "fontWeight": 700,
-            "letterSpacing": 0.03,
-            "textGap": 0,
-            "backgroundColor": null,
-            "textColor": null,
-            "padding": null,
-            "animated": true
-        },
-        {
             "id": "block-01",
             "type": "photos",
             "visible": true,
@@ -45,6 +28,23 @@
                     "positionY": 50
                 }
             ]
+        },
+        {
+            "id": "block-02",
+            "type": "ribbon",
+            "visible": true,
+            "text": "CALIGARI",
+            "repeat": 12,
+            "direction": "left",
+            "duration": 22,
+            "fontSize": 0.58,
+            "fontWeight": 700,
+            "letterSpacing": 0.03,
+            "textGap": 0,
+            "backgroundColor": null,
+            "textColor": null,
+            "padding": null,
+            "animated": true
         },
         {
             "id": "block-03",
