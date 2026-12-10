@@ -16,7 +16,7 @@
                 1
             ],
             "gap": 0,
-            "grayscale": false,
+            "grayscale": true,
             "saturation": 70,
             "contrast": 108,
             "gradient": true,
