@@ -198,6 +198,12 @@
                     "positionY": 50
                 }
             ]
+        },
+        {
+            "id": "26d90b30-c85e-45ab-865b-ff122c9f475c",
+            "type": "logo",
+            "visible": true,
+            "text": "C"
         }
     ],
     "fill": {
