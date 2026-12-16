@@ -172,6 +172,23 @@
             ]
         },
         {
+            "id": "9a7fbec2-d29c-479f-a4cc-842464216faf",
+            "type": "ribbon",
+            "visible": true,
+            "text": "CALIGARI",
+            "repeat": 12,
+            "direction": "right",
+            "duration": 22,
+            "fontSize": 0.58,
+            "fontWeight": 700,
+            "letterSpacing": 0.03,
+            "textGap": 0,
+            "backgroundColor": null,
+            "textColor": null,
+            "padding": null,
+            "animated": true
+        },
+        {
             "id": "9dc30366-679f-4ad6-ab86-c65e16f7fa37",
             "type": "photos",
             "visible": true,
