@@ -438,7 +438,7 @@
         }
     ],
     "fill": {
-        "enabled": true,
+        "enabled": false,
         "type": "logo",
         "text": "C"
     }
