@@ -51,8 +51,8 @@
             "type": "photos",
             "visible": true,
             "aspectRatio": [
-                3,
-                2
+                1,
+                0.45
             ],
             "columns": [
                 1,
@@ -62,24 +62,25 @@
                 1
             ],
             "gap": 1,
-            "grayscale": false,
+            "grayscale": true,
             "saturation": 70,
             "contrast": 108,
             "gradient": true,
             "photos": [
                 {
-                    "src": "photos/SIDEBARPHOTO_2026_12_09_003.webp",
+                    "src": "photos/SIDEBARPHOTO_2026_12_09_005.webp",
                     "fit": "cover",
-                    "positionX": 50,
+                    "positionX": 66,
                     "positionY": 50
                 },
                 {
                     "src": "photos/SIDEBARPHOTO_2026_12_09_004.webp",
                     "fit": "cover",
-                    "positionX": 50,
+                    "positionX": 56,
                     "positionY": 50
                 }
-            ]
+            ],
+            "layout": "grid"
         },
         {
             "id": "block-04",
@@ -99,7 +100,7 @@
             "animated": true
         },
         {
-            "id": "block-05",
+            "id": "0b222277-c118-4632-bb5f-622ef5997f2e",
             "type": "photos",
             "visible": true,
             "aspectRatio": [
@@ -119,7 +120,7 @@
             "gradient": true,
             "photos": [
                 {
-                    "src": "photos/SIDEBARPHOTO_2026_12_09_005.webp",
+                    "src": "photos/SIDEBARPHOTO_2026_12_20_004.webp",
                     "fit": "cover",
                     "positionX": 50,
                     "positionY": 50
@@ -144,12 +145,12 @@
             "animated": true
         },
         {
-            "id": "block-07",
+            "id": "c11cd5f4-a555-4543-b31c-ca0ec6234248",
             "type": "photos",
             "visible": true,
             "aspectRatio": [
-                3,
-                2
+                1,
+                1.05
             ],
             "columns": [
                 1
@@ -164,7 +165,7 @@
             "gradient": true,
             "photos": [
                 {
-                    "src": "photos/SIDEBARPHOTO_2026_12_09_006.webp",
+                    "src": "photos/SIDEBARPHOTO_2026_12_20_005.webp",
                     "fit": "cover",
                     "positionX": 50,
                     "positionY": 50
@@ -204,8 +205,8 @@
             ],
             "gap": 0,
             "grayscale": false,
-            "saturation": 70,
-            "contrast": 108,
+            "saturation": 117,
+            "contrast": 140,
             "gradient": true,
             "photos": [
                 {
@@ -215,6 +216,225 @@
                     "positionY": 50
                 }
             ]
+        },
+        {
+            "id": "d1e17b74-40ed-438b-8372-f3bfff27ede2",
+            "type": "ribbon",
+            "visible": true,
+            "text": "CALIGARI",
+            "repeat": 12,
+            "direction": "left",
+            "duration": 22,
+            "fontSize": 0.58,
+            "fontWeight": 700,
+            "letterSpacing": 0.03,
+            "textGap": 0,
+            "backgroundColor": null,
+            "textColor": null,
+            "padding": null,
+            "animated": true
+        },
+        {
+            "id": "6a4584cf-2367-41e0-983e-6b223b2463d7",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                1,
+                1.26
+            ],
+            "columns": [
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 0,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "photos/SIDEBARPHOTO_2026_12_20_010.webp",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 0
+                }
+            ]
+        },
+        {
+            "id": "6b0845f3-2a54-4d34-913e-beeede732a66",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                1,
+                1.02
+            ],
+            "columns": [
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 0,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "photos/SIDEBARPHOTO_2026_12_20_008.webp",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 23
+                }
+            ]
+        },
+        {
+            "id": "9ab1028f-5e41-4de0-b85f-6ceac2a4218e",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                1,
+                0.45
+            ],
+            "columns": [
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 0,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "photos/SIDEBARPHOTO_2026_12_20_009.webp",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 33
+                }
+            ]
+        },
+        {
+            "id": "e4d7cb0f-8212-426a-94e6-343b395910c5",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                1,
+                1.29
+            ],
+            "columns": [
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 0,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "photos/SIDEBARPHOTO_2026_12_20_013.webp",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 50
+                }
+            ]
+        },
+        {
+            "id": "9bdbcbd1-5a2e-4b92-bb5d-e33879c7381b",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                1,
+                1.07
+            ],
+            "columns": [
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 0,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "photos/SIDEBARPHOTO_2026_12_20_011.webp",
+                    "fit": "cover",
+                    "positionX": 50,
+                    "positionY": 10
+                }
+            ]
+        },
+        {
+            "id": "9f25a2c9-f348-4872-80a5-d076765b7c64",
+            "type": "ribbon",
+            "visible": true,
+            "text": "CALIGARI",
+            "repeat": 12,
+            "direction": "right",
+            "duration": 22,
+            "fontSize": 0.58,
+            "fontWeight": 700,
+            "letterSpacing": 0.03,
+            "textGap": 0,
+            "backgroundColor": null,
+            "textColor": null,
+            "padding": null,
+            "animated": true
+        },
+        {
+            "id": "9fc298a4-3164-47e5-b06b-6eaa35530019",
+            "type": "photos",
+            "visible": true,
+            "aspectRatio": [
+                1,
+                0.86
+            ],
+            "columns": [
+                1
+            ],
+            "rows": [
+                1
+            ],
+            "gap": 0,
+            "grayscale": false,
+            "saturation": 70,
+            "contrast": 108,
+            "gradient": true,
+            "photos": [
+                {
+                    "src": "photos/SIDEBARPHOTO_2026_12_20_002.webp",
+                    "fit": "cover",
+                    "positionX": 0,
+                    "positionY": 50
+                }
+            ]
+        },
+        {
+            "id": "84f8353e-4b1e-4ad2-ba2d-97e61bd4bb55",
+            "type": "ribbon",
+            "visible": true,
+            "text": "CALIGARI",
+            "repeat": 12,
+            "direction": "left",
+            "duration": 22,
+            "fontSize": 0.58,
+            "fontWeight": 700,
+            "letterSpacing": 0.03,
+            "textGap": 0,
+            "backgroundColor": null,
+            "textColor": null,
+            "padding": null,
+            "animated": true
         }
     ],
     "fill": {
